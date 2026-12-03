@@ -120,9 +120,9 @@ img.shot{object-position:70% 55%}
 @media (prefers-reduced-motion:reduce){.photos figure{transition:none}}
 .photos figcaption{position:absolute;left:6px;right:6px;bottom:6px;padding:24px 12px 10px;font-family:var(--f-serif);font-style:italic;font-size:14px;color:var(--fg);background:linear-gradient(to bottom,var(--bg-clear),rgba(0,0,0,.6))}
 
-/* desktop: the whole second screen fits in one viewport */
+/* desktop: the second screen fills one viewport, and grows if the text needs more room */
 @media (min-width:900px) and (min-height:600px){
-  .grid{grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(40px,5vw,80px);height:calc(100svh - 2 * var(--pad))}
+  .grid{grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(40px,5vw,80px);min-height:calc(100svh - 2 * var(--pad))}
   .photos{width:min(100%,calc((100svh - 2 * var(--pad)) * 15 / 16))}
 }
 </style>
@@ -175,6 +175,25 @@ img.shot{object-position:70% 55%}
   howpublished = {\url{https://allenai.org/papers/robotrack}}
 }</pre>
             <button class="textbtn" type="button" id="copy-bib">Copy BibTeX</button>
+          </div>
+          <div class="paper">
+            <p><a class="paper-title" href="https://allenai.org/papers/molmo3" target="_blank" rel="noopener">Molmo3: Unifying Visual Grounding and 3D Understanding in a Fully Open Vision-Language Model</a></p>
+            <p class="authors">C. D. Kim, S. Lee, C. Clark, … <strong>V. Shao</strong>, … R. Krishna, N. A. Smith</p>
+            <p class="links-row">
+              <span class="when" style="margin-left:0">Ai2, December 2026</span>
+              <a href="https://allenai.org/blog/molmo3" target="_blank" rel="noopener">Blog</a>
+              <a href="https://github.com/allenai/molmo3" target="_blank" rel="noopener">Code</a>
+              <button class="textbtn" type="button" id="cite-molmo3" aria-expanded="false" aria-controls="bib-molmo3">Cite</button>
+            </p>
+            <div class="bib" id="bib-molmo3" hidden>
+<pre id="bib-molmo3-text">@misc{molmo3,
+  title        = {Molmo3: Unifying Visual Grounding and 3D Understanding in a Fully Open Vision-Language Model},
+  author       = {Kim, Chris Dongjoo and Lee, Sangho and Clark, Christopher and Yun, Heeseung and Son, Jaehyeon and Choi, Suhwan and Jung, Yeonseok and Anderson, Taira and Lee, Sangkyu and Huang, Weikai and Khosla, Savya and Yang, Yue and Shao, Vincent and Cho, Jaemin and Tripathi, Rohun and Ren, Zhongzheng and Park, Jae Sung and Han, Winson and Kira, Zsolt and Kim, Gunhee and Krishna, Ranjay and Smith, Noah A.},
+  year         = {2026},
+  howpublished = {\url{https://allenai.org/papers/molmo3}}
+}</pre>
+              <button class="textbtn" type="button" id="copy-bib-molmo3">Copy BibTeX</button>
+            </div>
           </div>
           <div class="paper">
             <p><a class="paper-title" href="https://arxiv.org/abs/2601.10611" target="_blank" rel="noopener">Molmo2: Open Weights and Data for Vision-Language Models with Video Understanding and Grounding</a></p>
@@ -312,6 +331,7 @@ img.shot{object-position:70% 55%}
     });
   }
   wireCopy('copy-bib','bib-text');
+  wireCopy('copy-bib-molmo3','bib-molmo3-text');
   wireCopy('copy-bib-molmo2','bib-molmo2-text');
 })();
 </script>
